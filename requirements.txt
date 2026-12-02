@@ -1,0 +1,5 @@
+mcp==2.3.0
+# asyncua 1.1.8 installs on Python 3.14 but its client fails at run time there
+# (TypeError in the binary serializer). 2.1.0 is the newest release and runs on 3.14.
+asyncua==1.1.8; python_version < "3.14"
+asyncua==2.1.0; python_version >= "3.14"

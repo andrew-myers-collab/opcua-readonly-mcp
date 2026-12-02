@@ -1,0 +1,6 @@
+{"endpoint": "opc.tcp://127.0.0.1:4840/demo/", "security": null,
+ "roots": ["nsu=urn:demo:plant;s=Plant"],
+ "allow": ["nsu=urn:demo:plant;s=Plant", "nsu=urn:demo:plant;s=Plant.*"],
+ "deny":  ["nsu=urn:demo:plant;s=Plant.*.Maintenance*"],
+ "rate_per_minute": 60, "max_nodes_per_read": 50, "max_browse_results": 200,
+ "max_string_chars": 4096, "max_array_items": 1000, "timeout_s": 5, "audit_log": "audit.log"}

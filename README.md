@@ -1,5 +1,7 @@
 # opcua-readonly-mcp
 
+[![ci](https://github.com/andrew-myers-collab/opcua-readonly-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/opcua-readonly-mcp/actions/workflows/ci.yml)
+
 ## Problem
 An AI model that can browse and read plant data over OPC UA is useful. A model that can write a setpoint or call a method on a running machine is a safety risk. This project is a Model Context Protocol (MCP) server that lets a model browse and read OPC UA nodes through a node allowlist, a rate limit, and an audit log. The code has no write, method call, or subscription path. Static tests and runtime tests prove this. The tool limits what this server can send. It does not make a plant safe.
 

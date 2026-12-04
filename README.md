@@ -114,3 +114,7 @@ python -m unittest discover -s tests -t .
 - Tool argument type errors are rejected by the MCP SDK before the tool runs, so they have no audit line.
 
 All data is synthetic.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
